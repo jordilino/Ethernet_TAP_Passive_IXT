@@ -23,12 +23,12 @@ The board establishes a straight-through physical connection between the two inl
 
 | RJ45 Pin | Twisted Pair | Signal (`J1` $\leftrightarrow$ `J2`) | Line Encoding (`10M` / `100M`) | Probing Point |
 | :---: | :---: | :--- | :--- | :--- |
-| **1** | Pair 2 (`+`) | `TX+` / `BI_DA+` | Manchester / MLT-3 (`+`) | Differential Probe (`+`) — Pair A |
-| **2** | Pair 2 (`-`) | `TX-` / `BI_DA-` | Manchester / MLT-3 (`-`) | Differential Probe (`-`) — Pair A |
-| **3** | Pair 3 (`+`) | `RX+` / `BI_DB+` | Manchester / MLT-3 (`+`) | Differential Probe (`+`) — Pair B |
+| **1** | Pair 2 (`+`) | `TX+` | Manchester / MLT-3 (`+`) | Differential Probe (`+`) — Pair A |
+| **2** | Pair 2 (`-`) | `TX-` | Manchester / MLT-3 (`-`) | Differential Probe (`-`) — Pair A |
+| **3** | Pair 3 (`+`) | `RX+` | Manchester / MLT-3 (`+`) | Differential Probe (`+`) — Pair B |
 | **4** | Pair 1 (`+`) | Unused (`10/100M` pass-through) | — | Header Pass-through |
 | **5** | Pair 1 (`-`) | Unused (`10/100M` pass-through) | — | Header Pass-through |
-| **6** | Pair 3 (`-`) | `RX-` / `BI_DB-` | Manchester / MLT-3 (`-`) | Differential Probe (`-`) — Pair B |
+| **6** | Pair 3 (`-`) | `RX-` | Manchester / MLT-3 (`-`) | Differential Probe (`-`) — Pair B |
 | **7** | Pair 4 (`+`) | Unused (`10/100M` pass-through) | — | Header Pass-through |
 | **8** | Pair 4 (`-`) | Unused (`10/100M` pass-through) | — | Header Pass-through |
 
