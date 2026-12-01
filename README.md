@@ -86,6 +86,21 @@ Ethernet_TAP_IXT/
 
 ---
 
+## Acknowledgments & Ordering
+
+Special thanks to **[PCBWay](https://www.pcbway.com/)** for sponsoring and manufacturing the prototypes of this board, supporting open-source hardware and educational tools for the Telematics Laboratories at UPC.
+
+If you would like to manufacture or order this board directly from PCBWay, you can use the shared project link below:
+
+- **PCBWay Shared Project Link**: [Order Ethernet TAP IXT on PCBWay](https://www.pcbway.com/project/shareproject/XXXXXXXX.html) *(substitueix per l'enllaç públic un cop aprovat)*
+- **PCB Production Number**: `W1119720AS1L1`
+- **PCB Assembly Number**: `T-1L2W1119720A`
+
+> **Non-Profit & Charity Commitment:** The author receives **no financial profit or commission** from any orders placed through PCBWay. By agreement with PCBWay, 100% of any creator proceeds or rewards generated from shared project orders are donated directly to non-governmental organizations (NGOs).
+
+
+---
+
 ## Certification & Licensing
 
 This project follows the Open Source Hardware Association (OSHWA) open hardware guidelines (OSHWA certification pending).
@@ -98,6 +113,11 @@ This project follows the Open Source Hardware Association (OSHWA) open hardware 
 - **Creator**: Jordi Lino — Telematics Laboratories Manager, Campus Nord, Universitat Politècnica de Catalunya (UPC), Spain
 - **Project Type**: Education (`ETHERNET-TAP`, `TELEMATICS`)
 
+
+---
+
 ### Licenses
 - **Hardware Design** (Schematics, PCB layout, Gerbers): [CERN-OHL-S-v2](https://ohwr.org/cern_ohl_s_v2.txt)
 - **Documentation & Media**: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+---
