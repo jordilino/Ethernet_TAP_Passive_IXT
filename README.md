@@ -74,3 +74,30 @@ Ethernet_TAP_IXT/
 │   │   └── Ethernet_TAP.drl
 │   ├── Ethernet_TAP_BOM.csv
 │   └── Ethernet_TAP_Schematic.pdf
+```
+
+---
+
+## Bill of Materials (BOM)
+| Reference | Qty | Value / Component | Package / Footprint | Description / Part Number |
+| :--- | :--- | :--- | :--- | :--- |
+| J1, J2 | 2 | RJ45 Female 90° (8P8C) | RJ45_Amphenol_54602-x08_Horizontal | 8P8C Modular Jack, Right-Angle THT (LCSC: `C3S103` / MPN: `N2793A`) |
+| J3, J4 | 2 | Pin Header 1x4 (2.54 mm) | PinHeader_1x04_P2.54mm_Vertical | Differential probe test headers for twisted-pair signal probing (`TX±`, `RX±`) |
+
+---
+
+## Certification & Licensing
+
+This project follows the Open Source Hardware Association (OSHWA) open hardware guidelines (OSHWA certification pending).
+
+**[Official OSHWA Certification Record — UID: ES000060](https://certification.oshwa.org/es000060.html)**
+
+- **OSHWA UID**: [`PENDING`]( )
+- **Certification Date**: December 03, 2026
+- **Hardware Version**: 1.0
+- **Creator**: Jordi Lino — Telematics Laboratories Manager, Campus Nord, Universitat Politècnica de Catalunya (UPC), Spain
+- **Project Type**: Education (`ETHERNET-TAP`, `TELEMATICS`)
+
+### Licenses
+- **Hardware Design** (Schematics, PCB layout, Gerbers): [CERN-OHL-S-v2](https://ohwr.org/cern_ohl_s_v2.txt)
+- **Documentation & Media**: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
